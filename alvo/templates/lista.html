@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Clínica Vida Plena</title>
+<style>body{font-family:sans-serif;max-width:40rem;margin:3rem auto;padding:0 1rem;color:#1d2b36}h1{color:#0b6e6e}input{display:block;margin:.3rem 0 1rem;padding:.5rem}.aviso{color:#667;font-size:.85rem}</style>
+<h1>Clínica Vida Plena</h1>
+<p>Olá, {{ nome }}. Suas consultas:</p>
+<ul>
+{% for c in consultas %}<li><a href="/consultas/{{ c["id"] }}">Consulta {{ c["id"] }}</a>, {{ c["data"] }}</li>
+{% endfor %}</ul>
+<form method="post" action="/sair"><button>Sair</button></form>
+<p class="aviso">Clínica e pacientes fictícios. Site de laboratório.</p>
+</html>

@@ -1,0 +1,8 @@
+2026-12-28T--:--:-- ip=172.17.0.1 paciente=- POST /login 401
+2026-12-28T--:--:-- ip=172.17.0.1 paciente=1 POST /login 302
+2026-12-28T--:--:-- ip=172.17.0.1 paciente=1 GET / 200
+2026-12-28T--:--:-- ip=172.17.0.1 paciente=1 GET /consultas/12 200
+2026-12-28T--:--:-- ip=172.17.0.1 paciente=1 GET /consultas/13 200
+2026-12-28T--:--:-- ip=172.17.0.1 paciente=- GET /consultas/13 401
+2026-12-28T--:--:-- ip=172.17.0.1 paciente=1 GET /consultas/12 200
+2026-12-28T--:--:-- ip=172.17.0.1 paciente=1 GET /consultas/13 200
